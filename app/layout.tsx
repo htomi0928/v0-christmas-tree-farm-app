@@ -25,6 +25,13 @@ export const metadata: Metadata = {
   description:
     "Nordmann karácsonyfák Zalaegerszeg határában. Családias hangulat, barátoknak és ismerősöknek, beszélgetéssel – nem futószalagon.",
   generator: "v0.app",
+  // Pre-launch: keep the site out of search engines. Remove when going public.
+  robots: {
+    index: false,
+    follow: false,
+    nocache: true,
+    googleBot: { index: false, follow: false, noimageindex: true },
+  },
   icons: {
     icon: [
       { url: "/spruce-icon.png", type: "image/png" },
